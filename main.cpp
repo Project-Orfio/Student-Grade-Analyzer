@@ -3,7 +3,7 @@
 // CF117 - Introduction to Programming Project
 // ============================================================================
 
-// [SECTION 0 - SHARED HEADERS & CONSTANTS]
+// [SECTION 1 - SHARED HEADERS & CONSTANTS]
 #include <iostream>
 #include <iomanip>
 using namespace std;
@@ -11,7 +11,7 @@ using namespace std;
 const int MAX_SUBJECTS = 15;
 const int PASS_MARK = 50;
 
-// [SECTION 0B - FUNCTION PROTOTYPES]
+// [SECTION 2 - FUNCTION PROTOTYPES]
 int inputGrades(double grades[]);
 double calculateAverage(double grades[], int count);
 char getLetterGrade(double average);
@@ -21,7 +21,7 @@ void printStatus(int failedCount, int count);
 void printSummary(double grades[], int count);
 
 // ============================================================================
-// [SECTION 5A - MAIN FUNCTION & MENU]
+// [SECTION 3 - MAIN FUNCTION & MENU]
 // Ammar Ibrahim Mohamed Ibrahim (26030155)
 // Topics: variables, arrays, cin/cout, switch, do-while, function calls.
 // ============================================================================
@@ -80,7 +80,7 @@ int main()
 }
 
 // ============================================================================
-// [SECTION 1 - INPUT & VALIDATION]
+// [SECTION 4 - INPUT & VALIDATION]
 // Omar Mohamed Abdelrahman Abdoelrahman Elshekh (26030289)
 // Topics: cin/cout, arrays, for, while, do-while, if, logical OR (||), return.
 // ============================================================================
@@ -117,7 +117,7 @@ int inputGrades(double grades[])
 }
 
 // ============================================================================
-// [SECTION 2 - AVERAGE]
+// [SECTION 5 - AVERAGE CALCULATION]
 // Yousef Mohamed Shokry Adbdelhalem (26030301)
 // Topics: for loop, addition, division, double, return.
 // ============================================================================
@@ -134,7 +134,7 @@ double calculateAverage(double grades[], int count)
 }
 
 // ============================================================================
-// [SECTION 3 - LETTER GRADE]
+// [SECTION 6 - LETTER GRADE]
 // Abdelrahman Salem Abdelrahman Yousef Mohamed (26030204)
 // Topics: if, else if, else, comparisons, logical AND (&&), char, return.
 // ============================================================================
@@ -164,7 +164,7 @@ char getLetterGrade(double average)
 }
 
 // ============================================================================
-// [SECTION 4 - FAILED SUBJECTS & STATUS]
+// [SECTION 7 - FAILED SUBJECTS & STATUS]
 // Ammar Ibrahim Mohamed Ibrahim (26030155)
 // Topics: arrays, for loops, counters, if/else, nested if, void, return.
 // ============================================================================
@@ -226,7 +226,7 @@ void printStatus(int failedCount, int count)
 }
 
 // ============================================================================
-// [SECTION 5B - SUMMARY REPORT]
+// [SECTION 8 - SUMMARY REPORT]
 // Abdelrahman Essam Ahmed Mahmoud Elsayed (26030284)
 // Topics: function calls, arithmetic, type conversion, decimal formatting.
 // ============================================================================

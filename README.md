@@ -122,11 +122,11 @@ The input checks reject subject counts outside 1-15 and marks outside 0-100. Opt
 
 | Student | Assigned area |
 | --- | --- |
-| Ammar Ibrahim Mohamed Ibrahim | Failed subjects and status; main menu and integration (sections 4 and 5A) |
-| Omar Mohamed Abdelrahman Abdoelrahman Elshekh | Input and validation (section 1) |
-| Abdelrahman Essam Ahmed Mahmoud Elsayed | Summary report (section 5B) |
-| Abdelrahman Salem Abdelrahman Yousef Mohamed | Letter grade (section 3) |
-| Yousef Mohamed Shokry Adbdelhalem | Average calculation (section 2) |
+| Ammar Ibrahim Mohamed Ibrahim | Section 3 - Main Function & Menu; Section 7 - Failed Subjects & Status; integration |
+| Omar Mohamed Abdelrahman Abdoelrahman Elshekh | Section 4 - Input & Validation |
+| Abdelrahman Essam Ahmed Mahmoud Elsayed | Section 8 - Summary Report |
+| Abdelrahman Salem Abdelrahman Yousef Mohamed | Section 6 - Letter Grade |
+| Yousef Mohamed Shokry Adbdelhalem | Section 5 - Average Calculation |
 
 ## Repository contents
 
